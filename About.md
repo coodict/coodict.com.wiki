@@ -1,1 +1,1 @@
-Welcome to the coodict.com wiki!
+### 关于 Coodict.com
