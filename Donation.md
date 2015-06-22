@@ -3,3 +3,4 @@
 3. Donate server
 
 ![Tenpay](http://7xiijd.com1.z0.glb.clouddn.com/tenpay)
+![Alipay](http://7xiijd.com1.z0.glb.clouddn.com/alipay)
